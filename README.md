@@ -43,7 +43,7 @@ IoT is where I started. Early in my career I built a remote water monitoring sys
 
 - LinkedIn: [linkedin.com/in/euribe87](https://www.linkedin.com/in/euribe87)
 - X: [@tatotux](https://x.com/tatotux)
-- YouTube: [@tatoslife](https://www.youtube.com/@tatoslife)
+- YouTube: [@tatotuxdev](https://www.youtube.com/@tatotuxdev)
 - Email: eduardo@tatotux.dev
 
 Based in Costa Rica (UTC-6). I work remotely with teams in any US time zone.
